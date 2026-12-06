@@ -73,10 +73,6 @@ v.1.0.1<br/>
 
 ## Progress so far
 
-- **Current streak:** 0 days
-- **Longest streak:** 9 days
-- **Active days:** 57 days
-
 <p align="center">
   <img src="https://www.gitskins.com/api/section/stats?username=ranatalha04&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F132384427%3Fu%3D84cee5ce2b2aa1623a6660a4439da7f06a6d2c01%26v%3D4" alt="ranatalha04 stats visual" />
 </p>
